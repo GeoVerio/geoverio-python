@@ -3,7 +3,7 @@
 A synchronous client for Python 3.10 and later. No third-party runtime dependencies.
 
 ```sh
-python -m pip install "geoverio @ git+https://github.com/GeoVerio/geoverio-python.git@v0.1.0"
+python -m pip install "geoverio @ git+https://github.com/GeoVerio/geoverio-python.git@v0.1.1"
 ```
 
 Set GEOVERIO_API_KEY in your server environment. Run only the examples you need.
@@ -38,3 +38,7 @@ Run `python -m unittest discover -s tests` in a source checkout to test without 
 [Create a project](https://www.geoverio.com/register?utm_source=github&utm_medium=referral&utm_campaign=geoverio-python) and keep the key on the server. Requests use the project's allowance. Confirm a suggested address before using it. Treat location, tax and paycheck results as estimates. Avoid logging addresses, pay details and credentials.
 
 [API reference](https://www.geoverio.com/docs) · [Guides](https://www.geoverio.com/guides/) · [Plans](https://www.geoverio.com/pricing)
+
+## License
+
+[MIT](LICENSE)
