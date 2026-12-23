@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geoverio"
+version = "0.1.0"
+description = "GeoVerio IP, US address, sales tax and payroll API client"
+requires-python = ">=3.10"
+readme = "README.md"
+authors = [{ name = "GeoVerio" }]
+
+[project.urls]
+Documentation = "https://www.geoverio.com/docs"
+Source = "https://github.com/GeoVerio/geoverio-python"
+
+[tool.setuptools]
+packages = ["geoverio"]
